@@ -1,0 +1,4 @@
+instructions: |
+  For assigned issue work, follow .github/copilot-instructions.md and begin with
+  .github/skills/assigned-issue/SKILL.md. Preserve explicit user limits and saved
+  task boundaries; repository defaults do not authorize Azure operations.

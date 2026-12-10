@@ -1,0 +1,30 @@
+name: Copilot Setup Steps
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/**"
+      - "tools/check_copilot_setup.py"
+      - "tests/test_copilot_setup.py"
+  pull_request:
+    paths:
+      - ".github/**"
+      - "tools/check_copilot_setup.py"
+      - "tests/test_copilot_setup.py"
+
+jobs:
+  copilot-setup-steps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Verify bundled skills and references
+        run: python3 tools/check_copilot_setup.py
+      - name: Exercise missing and modified bundle handling
+        run: python3 -m unittest discover -s tests -p test_copilot_setup.py

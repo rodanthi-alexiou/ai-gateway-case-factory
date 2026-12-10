@@ -1,0 +1,3 @@
+# Preserve upstream bytes so lock hashes survive Windows and Linux checkouts.
+.github/skills/** -text whitespace=cr-at-eol,-blank-at-eof
+.github/instructions/copilot-tracking*.instructions.md -text whitespace=cr-at-eol,-blank-at-eof

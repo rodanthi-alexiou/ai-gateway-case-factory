@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "repository": "microsoft/hve-squad",
+      "revision": "0951d1e003a9b84fb744a4f51c2774106b652a90",
+      "skills": [
+        "rpi",
+        "rpi-research",
+        "rpi-plan",
+        "rpi-plan-critique",
+        "rpi-implement",
+        "rpi-review",
+        "rpi-refine"
+      ]
+    },
+    {
+      "repository": "Azure/aigateway",
+      "revision": "ee5667c0c7156f051bc1e978bbf93a21850970da",
+      "skills": [
+        "use-ai-gateway",
+        "manage-ai-gateway"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/instructions/hve-core/copilot-tracking-location.instructions.md",
+      "path": ".github/instructions/copilot-tracking-location.instructions.md",
+      "sha256": "d10493dfe1ae19a5fae38543362ea6c349a407f40718bc6e616ae57a069d2b5a"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/instructions/hve-core/copilot-tracking.instructions.md",
+      "path": ".github/instructions/copilot-tracking.instructions.md",
+      "sha256": "c35812023811264f4acacb8b5714343d320aa4185075175019df6703a931e5b7"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "LICENSE",
+      "path": ".github/skills/licenses/aigateway.txt",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": "LICENSE.TXT",
+      "path": ".github/skills/licenses/hve-squad.txt",
+      "sha256": "950b647e652c0cc167055c2cbf14539cdfcfde5d7ff97d3964915fc8578abf7c"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/manage-ai-gateway/SKILL.md",
+      "path": ".github/skills/manage-ai-gateway/SKILL.md",
+      "sha256": "14304bc41f8f3a5730e8f35bae2f3ed12a7d084c8b1039139497d0467bdc2cd9"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/manage-ai-gateway/references/gateway-lifecycle.md",
+      "path": ".github/skills/manage-ai-gateway/references/gateway-lifecycle.md",
+      "sha256": "79c3cce8fb6c7465b425fc04ba6181f68ac09c7444f87b7bf3cacdf4ba534e55"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/manage-ai-gateway/references/keys-and-identities.md",
+      "path": ".github/skills/manage-ai-gateway/references/keys-and-identities.md",
+      "sha256": "5c8a18be2b9660c9e1a71c59643f1d4ae6f1f399b5bfc76cb9dc7ce0ad2ca022"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/manage-ai-gateway/references/mcp.md",
+      "path": ".github/skills/manage-ai-gateway/references/mcp.md",
+      "sha256": "b1308e12a06e35b1f4d321ea3f4cb8fa97852678c3ab56587a81f5369f67505f"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/manage-ai-gateway/references/models-and-routing.md",
+      "path": ".github/skills/manage-ai-gateway/references/models-and-routing.md",
+      "sha256": "93ffee2a8a5d1a986c368788f1650c23f04fcd6d1e7ccee0e409a53da8915310"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/manage-ai-gateway/references/networking.md",
+      "path": ".github/skills/manage-ai-gateway/references/networking.md",
+      "sha256": "838fca254d790448053a7f34b8800ab20b79e1f8628e2908ae468ee56c0124a8"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/manage-ai-gateway/references/policies.md",
+      "path": ".github/skills/manage-ai-gateway/references/policies.md",
+      "sha256": "3cf20265003dec5a07745de576bd77bb8fac2dd8045d65e0464318f47016fab0"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/manage-ai-gateway/references/telemetry-and-troubleshooting.md",
+      "path": ".github/skills/manage-ai-gateway/references/telemetry-and-troubleshooting.md",
+      "sha256": "df4d807ea39f437a3bec20e81e832b75960aa7e8eae8d9aaea9b2ccddfb99f97"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-implement/SKILL.md",
+      "path": ".github/skills/rpi-implement/SKILL.md",
+      "sha256": "1f9c61aae2bc59c0f51f3a13fc4eac46f6d7cd52df037b449a2401a1a666e5cb"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-implement/references/implementation.md",
+      "path": ".github/skills/rpi-implement/references/implementation.md",
+      "sha256": "5ec0a1ec3ae30f3877632b710a524969f86b428d70b8638fc2c5e71eb02d2ba2"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-implement/templates/changes-log.md",
+      "path": ".github/skills/rpi-implement/templates/changes-log.md",
+      "sha256": "e9cdfe1b33299069c7293e8f4596f659eb2c0b435e5497671929840a93fda10c"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-plan-critique/SKILL.md",
+      "path": ".github/skills/rpi-plan-critique/SKILL.md",
+      "sha256": "59720bafd9bdfe577a271c63288acddb7e3b7060d40db8a24065b737675e43df"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-plan-critique/references/lens-assessment.md",
+      "path": ".github/skills/rpi-plan-critique/references/lens-assessment.md",
+      "sha256": "8274ddaabd7d1c8076493000bd31b76fadba634a039309780e1642df4b146e7a"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-plan-critique/templates/plan-critique.md",
+      "path": ".github/skills/rpi-plan-critique/templates/plan-critique.md",
+      "sha256": "73fd32456095323df2f1f04ca4d82004c75f7162ca756350eff6c72213febd0d"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-plan/SKILL.md",
+      "path": ".github/skills/rpi-plan/SKILL.md",
+      "sha256": "fe1388cbd3073b844e91c3aceeb793d4b1a0d4685c81ba100f0e38bf85d87653"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-plan/references/planning.md",
+      "path": ".github/skills/rpi-plan/references/planning.md",
+      "sha256": "eb31bfdea9a138b6fe73a0378fab6a7a371e9789ec2f15f7f176ed041d19cee1"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-plan/templates/implementation-plan.md",
+      "path": ".github/skills/rpi-plan/templates/implementation-plan.md",
+      "sha256": "cd91b9ab9707182350e105885386668e4787cf9d0c86e6b4d88b6c94f90b0978"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-refine/SKILL.md",
+      "path": ".github/skills/rpi-refine/SKILL.md",
+      "sha256": "f7d729d8058fbdcda93d3aba715561b1042f500ada5c811b5dfbe6ec0760bf2b"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-refine/references/refinement.md",
+      "path": ".github/skills/rpi-refine/references/refinement.md",
+      "sha256": "009d0cd44aa89b733023357efef708cce991a5c9d81250108379ea0d8e345727"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-refine/templates/refinement-log.md",
+      "path": ".github/skills/rpi-refine/templates/refinement-log.md",
+      "sha256": "5fe094031c5bf1c0030d9a2850772ebbd63a7aa9ee9af9262bb68d6c115c26f7"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-research/SKILL.md",
+      "path": ".github/skills/rpi-research/SKILL.md",
+      "sha256": "7b8903d39cbfa1a232c6f990e51f62840014f8115ca7d33fd3a1658694bf32fd"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-research/references/research.md",
+      "path": ".github/skills/rpi-research/references/research.md",
+      "sha256": "856318a1d942f3faba93d23ca4f07fa682dbb2a858923ecbb5f93acd04a765ee"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-research/templates/research.md",
+      "path": ".github/skills/rpi-research/templates/research.md",
+      "sha256": "a4e7f3574035db2a4145c983fee8464ae7ad0fcf7c0ddd25363a0d485ae840c0"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-review/SKILL.md",
+      "path": ".github/skills/rpi-review/SKILL.md",
+      "sha256": "05323b4b86c04cadd6c8b318a866d1d3ab089a0c150420ec9fb0ab00a092f458"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-review/references/business-alignment.md",
+      "path": ".github/skills/rpi-review/references/business-alignment.md",
+      "sha256": "6f512ad318a2c17fa920bd0077295ece376204873c27aeb17ae1db186f976af0"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-review/references/review.md",
+      "path": ".github/skills/rpi-review/references/review.md",
+      "sha256": "a2d7a2966889b6a670353ac394d7851f90e2cbde8700071df405a2bf40544d7c"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi-review/templates/review-log.md",
+      "path": ".github/skills/rpi-review/templates/review-log.md",
+      "sha256": "d99952620f110c736cc28119fd7e680db618a6743065d8483ea63e1b26f3e9d0"
+    },
+    {
+      "source": "microsoft/hve-squad",
+      "upstream_path": ".github/skills/rpi/rpi/SKILL.md",
+      "path": ".github/skills/rpi/SKILL.md",
+      "sha256": "6ade146e68b4208c36878a2ba51ec0155a2af1b4b57d6fc9d6964476ad97bd7a"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/use-ai-gateway/SKILL.md",
+      "path": ".github/skills/use-ai-gateway/SKILL.md",
+      "sha256": "27410028dd22d864e27b8055f9b050264471522f192ca1fdb49c898718da3e01"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/use-ai-gateway/references/authentication.md",
+      "path": ".github/skills/use-ai-gateway/references/authentication.md",
+      "sha256": "577921dc854e7d4a478188e90519254f1015dd292de5f179244c64f9648883d8"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/use-ai-gateway/references/connection.md",
+      "path": ".github/skills/use-ai-gateway/references/connection.md",
+      "sha256": "5e7e7ed7e8ae853e579d037ef365afcc436b9775e586e3af5a5a721fd3ba54ca"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/use-ai-gateway/references/diagnostics.md",
+      "path": ".github/skills/use-ai-gateway/references/diagnostics.md",
+      "sha256": "809d633bf79808a343480dbefcb06e1e11658a2983c46d1ea5105b127b0e6f97"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/use-ai-gateway/references/mcp.md",
+      "path": ".github/skills/use-ai-gateway/references/mcp.md",
+      "sha256": "f307a3615786e839916b113c585d653dc8eeee3553fba23b95385523c5f82c4d"
+    },
+    {
+      "source": "Azure/aigateway",
+      "upstream_path": "skills/use-ai-gateway/references/models.md",
+      "path": ".github/skills/use-ai-gateway/references/models.md",
+      "sha256": "e8e89d1265a378cd3a8476fd056476cfc711485b2b5ba4ca8159064e452d8e19"
+    }
+  ]
+}

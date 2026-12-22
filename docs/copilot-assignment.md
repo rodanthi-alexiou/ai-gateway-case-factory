@@ -76,9 +76,9 @@ making it available in this public repository. Local uncommitted plans are not
 visible to GitHub's cloud agent. Include only reviewed issue-specific context;
 do not stage all local tracking/grounding files to make assignment work.
 
-`docs/backlog.md` remains a manual snapshot; assignments do not automatically
-change issue states or complete prerequisite work. Start with an eligible issue,
-not the entire dependency chain at once.
+GitHub issues own backlog state and dependencies; assignments do not
+automatically change issue states or complete prerequisite work. Start with an
+eligible issue, not the entire dependency chain at once.
 
 ## Host configuration
 

@@ -20,7 +20,7 @@ generated documents. Existing grounding files are not publication-ready.
 Publish only reviewed, public-safe task evidence; do not stage unrelated local
 tracking or grounding files.
 
-GitHub issues own issue state; `docs/backlog.md` is a manual snapshot. Preserve
-stable `F-xx` mappings and distinguish issue state from demonstrated completion.
+GitHub issues own backlog state and scope. Preserve stable `F-xx` mappings in
+issues and distinguish issue state from demonstrated completion.
 Do not merge PRs, change repository permissions, or generate Agent assessment
 blocks.

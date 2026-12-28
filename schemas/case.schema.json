@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Gateway case contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "identity_ref",
+    "owner_alias",
+    "partner_alias",
+    "customer_codename",
+    "model_selections",
+    "tool_selections",
+    "pattern_selections",
+    "quota",
+    "monthly_usd_budget",
+    "guardrails",
+    "data_classification",
+    "showcase_features",
+    "start_date",
+    "end_date",
+    "graduation_target",
+    "synthetic_or_anonymized_data_attested"
+  ],
+  "properties": {
+    "identity_ref": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Reference to one pre-existing identity dedicated to this case."
+    },
+    "owner_alias": {
+      "type": "string",
+      "minLength": 1
+    },
+    "partner_alias": {
+      "type": "string",
+      "minLength": 1
+    },
+    "customer_codename": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_selections": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "tool_selections": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "pattern_selections": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "quota": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "requests_per_minute": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tokens_per_minute": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "monthly_usd_budget": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Requested or estimated allowance; not a guaranteed spend cutoff."
+    },
+    "guardrails": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "data_classification": {
+      "type": "string",
+      "minLength": 1
+    },
+    "showcase_features": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "graduation_target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "synthetic_or_anonymized_data_attested": {
+      "const": true
+    },
+    "preview_features": {
+      "type": "array",
+      "default": [],
+      "uniqueItems": true,
+      "description": "Omit or leave empty to keep preview features off; entries are explicit opt-ins.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "preview_management_paths": {
+      "type": "array",
+      "default": [],
+      "uniqueItems": true,
+      "description": "Omit or leave empty to keep preview management paths off; entries are explicit opt-ins.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "fixture_metadata": {
+      "type": "object",
+      "required": [
+        "deployable",
+        "example_only",
+        "notice"
+      ],
+      "properties": {
+        "deployable": {
+          "const": false
+        },
+        "example_only": {
+          "const": true
+        },
+        "notice": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

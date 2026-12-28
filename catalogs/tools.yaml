@@ -1,0 +1,8 @@
+tools:
+  - id: fixture-tool-lookup
+    server_id: fixture-mcp-server
+    tool_name: fixture_lookup
+    status: non-deployable-fixture
+    deployable: false
+    preview: false
+    description: Synthetic catalog entry; not a callable MCP server or tool.

@@ -1,0 +1,34 @@
+name: Validate cases
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/validate-case.yml"
+      - "tools/**"
+      - "tests/**"
+      - "schemas/**"
+      - "catalogs/**"
+      - "cases/**"
+      - "case-inventory.yaml"
+      - "README.md"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-cases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install validation dependencies
+        run: python3 -m pip install --disable-pip-version-check -r tools/requirements-validation.txt
+      - name: Run focused case tests
+        run: python3 -m unittest discover -s tests -p 'test_case*.py'
+      - name: Validate active cases
+        run: python3 tools/validate_cases.py

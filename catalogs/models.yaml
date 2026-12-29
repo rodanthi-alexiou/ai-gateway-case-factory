@@ -1,0 +1,6 @@
+models:
+  - id: fixture-model-text
+    status: non-deployable-fixture
+    deployable: false
+    preview: false
+    description: Synthetic catalog entry; not a callable model alias.

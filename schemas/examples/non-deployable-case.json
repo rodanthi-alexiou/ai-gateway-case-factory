@@ -1,0 +1,39 @@
+{
+  "identity_ref": "fixture-identity-example-001",
+  "owner_alias": "fixture-owner",
+  "partner_alias": "fixture-partner",
+  "customer_codename": "example-customer",
+  "model_selections": [
+    "fixture-model-text"
+  ],
+  "tool_selections": [
+    "fixture-tool-lookup"
+  ],
+  "pattern_selections": [
+    "fixture-pattern-summarize"
+  ],
+  "quota": {
+    "requests_per_minute": 10,
+    "tokens_per_minute": 1000
+  },
+  "monthly_usd_budget": 25,
+  "guardrails": [
+    "synthetic-data-only",
+    "fixture-responses-only"
+  ],
+  "data_classification": "synthetic",
+  "showcase_features": [
+    "deterministic-fixture-response"
+  ],
+  "start_date": "2026-01-01",
+  "end_date": "2026-04-01",
+  "graduation_target": "demonstrate-the-contract-shape",
+  "synthetic_or_anonymized_data_attested": true,
+  "preview_features": [],
+  "preview_management_paths": [],
+  "fixture_metadata": {
+    "deployable": false,
+    "example_only": true,
+    "notice": "Illustrative fixture only; do not deploy or treat its identity reference as real."
+  }
+}

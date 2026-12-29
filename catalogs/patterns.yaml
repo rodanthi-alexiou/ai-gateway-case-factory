@@ -1,0 +1,6 @@
+patterns:
+  - id: fixture-pattern-summarize
+    status: non-deployable-fixture
+    deployable: false
+    preview: false
+    description: Synthetic pattern entry; not an approved deployment pattern.

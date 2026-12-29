@@ -9,6 +9,12 @@ instructions start automatic, issue-scoped RPI with bundled AI Gateway skills;
 Azure operations still require separate authorization. See
 [assignment setup and limits](docs/copilot-assignment.md).
 
+## Gateway capabilities
+
+Before designing case onboarding, review the [typed Azure AI Gateway capability
+boundaries](docs/gateway-capabilities.md), including the unsupported controls
+that keep live onboarding gated.
+
 ## Offline case validation
 
 Install the local validation dependencies and run the focused contract tests and
